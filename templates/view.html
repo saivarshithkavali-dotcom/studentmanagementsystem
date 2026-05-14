@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Student Data</title>
+    <style>
+        th,td{
+            margin: 10px;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <table border="2" style="border-collapse: collapse;">
+        <tr>
+            <th>Sid</th>
+            <th>Sname</th>
+            <th>Sbranch</th>
+            <th>Smarks</th>
+            <th>Spno</th>
+        </tr>
+        {%for s in students%}
+            <tr>
+                <td>{{s[0]}}</td>
+                <td>{{s[1]}}</td>
+                <td>{{s[2]}}</td>
+                <td>{{s[3]}}</td>
+                <td>{{s[4]}}</td>
+            </tr>
+
+        {%endfor%}
+    </table>
+    <h3> <a href="/">Go Back</a></h3>
+
+
+   
+
+    
+</body>
+</html>
